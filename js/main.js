@@ -1,7 +1,6 @@
-// Ждём загрузки страницы
 document.addEventListener('DOMContentLoaded', () => {
 
-    // --- 1. Мобильное меню ---
+    // --- Мобилка ---
     const menuToggle = document.querySelector('.menu-toggle');
     const mainNav = document.getElementById('main-nav');
 
@@ -11,24 +10,23 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // --- 2. Функция для загрузки JSON ---
-    // Принимает путь к файлу и функцию, которая выполнится после загрузки
+    // --- Загрузка JSON ---
     async function loadJSON(url, callback) {
         try {
-            const response = await fetch(url); // 1. Скачиваем файл
+            const response = await fetch(url);
             if (!response.ok) throw new Error('Ошибка HTTP: ' + response.status);
-            const data = await response.json(); // 2. Превращаем в JS-объект
-            callback(data); // 3. Передаём данные дальше
+            const data = await response.json();
+            callback(data);
         } catch (error) {
             console.error('Ошибка загрузки:', error);
         }
     }
 
-    // --- 3. Если мы на странице каталога ---
+    // --- Каталог + корзина ---
     const container = document.getElementById('items-container');
     if (container) {
         loadJSON('data/items.json', (items) => {
-            container.innerHTML = ''; // очищаем
+            container.innerHTML = '';
             items.forEach(item => {
                 const card = document.createElement('div');
                 card.className = 'card';
@@ -38,14 +36,32 @@ document.addEventListener('DOMContentLoaded', () => {
                         <h3>${item.name}</h3>
                         <p>${item.price} ₽</p>
                         <p>${item.description}</p>
+                        <div class="cart-controls">
+                            <label for="qty-${item.id}">Кол-во:</label>
+                            <input type="number" id="qty-${item.id}" name="quantity" value="1" min="1" max="10" class="qty-input">
+                            <button class="add-to-cart-btn" data-product-name="${item.name}">В корзину</button>
+                        </div>
                     </div>
                 `;
                 container.appendChild(card);
             });
         });
+
+        // Корзина »
+        container.addEventListener('click', (event) => {
+            const btn = event.target.closest('.add-to-cart-btn');
+            if (!btn) return;
+
+            const productName = btn.dataset.productName;
+            const qtyInput = btn.parentElement.querySelector('.qty-input');
+            const quantity = qtyInput.value;
+
+            const searchQuery = `Купить ${productName} ${quantity} шт.`;
+            window.location.href = `https://www.google.com/search?q=${encodeURIComponent(searchQuery)}`;
+        });
     }
 
-    // --- 4. Если мы на странице "Обо мне" ---
+    // --- Обо мне ---
     const studentSection = document.getElementById('student-info');
     if (studentSection) {
         loadJSON('data/student.json', (data) => {

@@ -4,20 +4,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (form) {
         form.addEventListener('submit', (event) => {
-            event.preventDefault(); // Отменяем перезагрузку страницы
+            event.preventDefault();
 
-            // Собираем данные из формы
             const formData = new FormData(form);
             const data = Object.fromEntries(formData.entries());
 
-            // Проверка на пустые значения (хотя required уже помогает)
             if (!data.customerName || !data.quantity || !data.payment) {
                 message.textContent = 'Пожалуйста, заполните все поля.';
                 message.style.color = 'red';
                 return;
             }
 
-            // Отправляем на тестовый сервер (httpbin.org)
             fetch('https://httpbin.org/post', {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
@@ -30,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
             .then(() => {
                 message.textContent = `Спасибо, ${data.customerName}! Заказ на ${data.quantity} шт. принят.`;
                 message.style.color = 'green';
-                form.reset(); // Очищаем форму
+                form.reset();
             })
             .catch(error => {
                 message.textContent = 'Ошибка отправки. Попробуйте позже.';

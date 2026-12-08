@@ -104,6 +104,36 @@ section {
 
 .card-content { padding: 1rem; }
 
+/* Корзина*/
+.cart-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+.qty-input {
+    width: 60px;
+    padding: 0.4rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.add-to-cart-btn {
+    background: #1a1a2e;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.add-to-cart-btn:hover { background: #e94560; }
+
 /* Форма */
 .order-form {
     max-width: 600px;
@@ -147,7 +177,17 @@ section {
 
 #form-message { margin-top: 1rem; font-weight: 500; }
 
-/* Адаптивность для телефонов */
+/* --- Ajnj В "ОБО МНЕ" --- */
+#student-info img.avatar {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+/* Адаптивность */
 @media (max-width: 768px) {
     header { flex-wrap: wrap; padding: 1rem; }
     .nav-list {

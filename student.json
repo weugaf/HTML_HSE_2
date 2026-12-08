@@ -1,0 +1,19 @@
+{
+  "student": {
+    "name": "Рождественская Одри",
+    "email": "oorozhdestvenskaya@edu.hse.ru",
+    "photo": "images/student-demo.jpg",
+    "kr1": "https://github.com/weugaf/HTML_HSE",
+    "kr2": "https://github.com/твой-ник/knight-shop"
+  },
+  "program": {
+    "name": "Компьютерные науки и технологии",
+    "link": "https://www.hse.ru/ba/applied-mathematics",
+    "manager": {
+      "name": "Петров Пётр",
+      "email": "p.petrov@example.com",
+      "photo": "images/student-demo.jpg",
+      "page": "https://www.hse.ru/staff/petrov"
+    }
+    }
+}
