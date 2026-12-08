@@ -1,0 +1,19 @@
+{
+  "student": {
+    "name": "Иванова Анна",
+    "email": "a.ivanova@example.com",
+    "photo": "images/student.jpg",
+    "kr1": "https://github.com/weugaf/HTML_HSE",
+    "kr2": "https://github.com/твой-ник/knight-shop"
+  },
+  "program": {
+    "name": "Прикладная математика и информатика",
+    "link": "https://www.hse.ru/ba/applied-mathematics",
+    "manager": {
+      "name": "Петров Пётр",
+      "email": "p.petrov@example.com",
+      "photo": "images/manager.jpg",
+      "page": "https://www.hse.ru/staff/petrov"
+    }
+  }
+}

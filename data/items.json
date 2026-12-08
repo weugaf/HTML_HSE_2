@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Рыцарский шлем",
+    "price": 15000,
+    "image": "images/armor1.jpg",
+    "description": "Стальной шлем с забралом. Защита головы."
+  },
+  {
+    "id": 2,
+    "name": "Кольчуга",
+    "price": 25000,
+    "image": "images/armor2.jpg",
+    "description": "Плетёная кольчуга из 10 000 колец."
+  },
+  {
+    "id": 3,
+    "name": "Нагрудник",
+    "price": 18000,
+    "image": "images/armor3.jpg",
+    "description": "Кираса из закалённой стали."
+  },
+  {
+    "id": 4,
+    "name": "Наручи",
+    "price": 8000,
+    "image": "images/armor4.jpg",
+    "description": "Защита предплечий."
+  },
+  {
+    "id": 5,
+    "name": "Поножи",
+    "price": 12000,
+    "image": "images/armor5.jpg",
+    "description": "Защита ног."
+  },
+  {
+    "id": 6,
+    "name": "Меч",
+    "price": 20000,
+    "image": "images/armor6.jpg",
+    "description": "Полуторный меч из дамасской стали."
+  },
+  {
+    "id": 7,
+    "name": "Щит",
+    "price": 10000,
+    "image": "images/armor7.jpg",
+    "description": "Деревянный щит с металлической оковкой."
+  },
+  {
+    "id": 8,
+    "name": "Перчатки",
+    "price": 5000,
+    "image": "images/armor8.jpg",
+    "description": "Кожаные перчатки с металлическими пластинами."
+  }
+]
