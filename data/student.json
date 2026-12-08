@@ -14,15 +14,6 @@
       "email": "p.petrov@example.com",
       "photo": "images/student-demo.jpg",
       "page": "https://www.hse.ru/staff/petrov"
-    },
-    "program": {
-    "name": "Компьютерные науки и технологии",
-    "link": "https://www.hse.ru/ba/applied-mathematics",
-    "manager": {
-      "name": "Петров Пётр",
-      "email": "p.petrov@example.com",
-      "photo": "images/student-demo.jpg",
-      "page": "https://www.hse.ru/staff/petrov"
     }
     }
 }
