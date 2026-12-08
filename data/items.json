@@ -1,58 +1,58 @@
 [
   {
     "id": 1,
-    "name": "Рыцарский шлем",
+    "name": "Крутая Броня",
     "price": 15000,
-    "image": "images/armor1.jpg",
+    "image": "images/amr1.jpg",
     "description": "Стальной шлем с забралом. Защита головы."
   },
   {
     "id": 2,
-    "name": "Кольчуга",
+    "name": "Более крутая броня",
     "price": 25000,
-    "image": "images/armor2.jpg",
+    "image": "images/amr2.jpg",
     "description": "Плетёная кольчуга из 10 000 колец."
   },
   {
     "id": 3,
-    "name": "Нагрудник",
+    "name": "Доспехи большие",
     "price": 18000,
-    "image": "images/armor3.jpg",
+    "image": "images/amr3.jpg",
     "description": "Кираса из закалённой стали."
   },
   {
     "id": 4,
-    "name": "Наручи",
+    "name": "Доспехи средние",
     "price": 8000,
-    "image": "images/armor4.jpg",
+    "image": "images/amr4.jpg",
     "description": "Защита предплечий."
   },
   {
     "id": 5,
-    "name": "Поножи",
+    "name": "Доспехи",
     "price": 12000,
-    "image": "images/armor5.jpg",
+    "image": "images/amr5.jpg",
     "description": "Защита ног."
   },
   {
     "id": 6,
-    "name": "Меч",
+    "name": "Доспехи маленькие",
     "price": 20000,
-    "image": "images/armor6.jpg",
+    "image": "images/amr1.jpg",
     "description": "Полуторный меч из дамасской стали."
   },
   {
     "id": 7,
-    "name": "Щит",
+    "name": "Доспехи очень большие",
     "price": 10000,
-    "image": "images/armor7.jpg",
+    "image": "images/amr2.jpg",
     "description": "Деревянный щит с металлической оковкой."
   },
   {
     "id": 8,
-    "name": "Перчатки",
+    "name": "Броня",
     "price": 5000,
-    "image": "images/armor8.jpg",
+    "image": "images/amr4.jpg",
     "description": "Кожаные перчатки с металлическими пластинами."
   }
 ]
