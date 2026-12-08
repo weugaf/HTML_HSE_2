@@ -197,7 +197,10 @@ section {
         gap: 0.5rem;
         padding-top: 1rem;
     }
-    .nav-list.open { display: flex; }
+
+    #main-nav.open .nav-list { 
+        display: flex; 
+    }
     .menu-toggle { display: block; }
     .gallery-grid { grid-template-columns: 1fr; }
     .page-nav { flex-direction: column; }
