@@ -4,16 +4,16 @@
     "email": "oorozhdestvenskaya@edu.hse.ru",
     "photo": "images/student-demo.jpg",
     "kr1": "https://github.com/weugaf/HTML_HSE",
-    "kr2": "https://github.com/твой-ник/knight-shop"
+    "kr2": "https://github.com/weugaf/HTML_HSE_2"
   },
   "program": {
-    "name": "Компьютерные науки и технологии",
-    "link": "https://www.hse.ru/ba/applied-mathematics",
+    "name": "Основы web-технологий",
+    "link": "https://www.hse.ru/edu/courses/1163485745",
     "manager": {
-      "name": "Петров Пётр",
-      "email": "p.petrov@example.com",
-      "photo": "images/student-demo.jpg",
-      "page": "https://www.hse.ru/staff/petrov"
+      "name": "Марширов Виктор Викторович",
+      "email": "vmarshirov@hse.ru",
+      "photo": "images/manager.jpg",
+      "page": "https://www.hse.ru/edu/courses/1163485745"
     }
-    }
+  }
 }
