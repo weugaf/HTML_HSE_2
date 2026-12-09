@@ -56,6 +56,11 @@ document.addEventListener('DOMContentLoaded', () => {
             const qtyInput = btn.parentElement.querySelector('.qty-input');
             const quantity = qtyInput.value;
 
+            let cart = JSON.parse (localStorage.getItem('cart')
+        const
+                
+            
+            
             const searchQuery = `Купить ${productName} ${quantity} шт.`;
             window.location.href = `https://www.google.com/search?q=${encodeURIComponent(searchQuery)}`;
         });
